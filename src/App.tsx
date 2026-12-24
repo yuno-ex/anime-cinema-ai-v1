@@ -116,7 +116,7 @@ export default function App() {
     setMessage(ta ? 'Video Prompt தயாராகிவிட்டது!' : 'Video prompt is ready!');
   };
 
-  const copyText = async (text) => {
+  const copyText = async (text:string) => {
     try {
       await navigator.clipboard.writeText(text);
       setMessage(ta ? 'Copy செய்யப்பட்டது!' : 'Copied successfully!');
